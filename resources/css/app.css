@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        background-color: #111111;
+        color: #F5F0E8;
+        font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+
+    ::selection {
+        background-color: #C6A875;
+        color: #111111;
+    }
+
+    ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: #111111;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: #2E2E2E;
+        border-radius: 9999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: #C6A875;
+    }
+}
+
+@keyframes eqPulse {
+    0%, 100% {
+        transform: scaleY(0.25);
+    }
+    50% {
+        transform: scaleY(1);
+    }
+}
+
+.animate-eq-1 {
+    animation: eqPulse 0.85s ease-in-out infinite;
+    transform-origin: bottom;
+}
+
+.animate-eq-2 {
+    animation: eqPulse 0.65s ease-in-out infinite 0.2s;
+    transform-origin: bottom;
+}
+
+.animate-eq-3 {
+    animation: eqPulse 0.95s ease-in-out infinite 0.35s;
+    transform-origin: bottom;
+}
